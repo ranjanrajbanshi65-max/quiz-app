@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buzz In — Trivia Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header class="masthead">
+      <p class="eyebrow">GENERAL KNOWLEDGE</p>
+      <h1>Give <span>Answer</span></h1>
+    </header>
+
+    <div class="scoreboard">
+      <div class="plate">
+        <span class="plate-label">Score</span>
+        <span class="plate-digits" id="score">000</span>
+      </div>
+      <div class="plate">
+        <span class="plate-label">Time</span>
+        <span class="plate-digits" id="timer">10</span>
+      </div>
+    </div>
+
+    <main class="quiz-card" id="quizCard">
+      <div class="progress-track" id="progressTrack"></div>
+
+      <div class="timer-bar-track">
+        <div class="timer-bar" id="timerBar"></div>
+      </div>
+
+      <p class="question-eyebrow">Question <span id="qNum">1</span> / <span id="qTotal">10</span></p>
+      <h2 class="question-text" id="question">Loading question…</h2>
+
+      <div class="options" id="options"></div>
+    </main>
+
+    <section class="result-card hidden" id="resultCard">
+  <div class="trophy-wrap">
+    <span class="trophy" id="trophyIcon">🏆</span>
+  </div>
+  <p class="result-level" id="resultLevel">Level: Gold</p>
+  <p class="result-eyebrow" id="resultEyebrow">Final tally</p>
+  <p class="result-score" id="finalScore">0 / 10</p>
+  <p class="result-line" id="resultLine">—</p>
+  <button class="restart-btn" id="restartBtn">Play again</button>
+</section>
+    <div class="options" id="options"></div>
+
+      <button class="pass-btn" id="passBtn">Pass</button>
+    </main>
+
+  </div>
+  
+
+<script src="script.js"></script>
+</body>
+</html>
